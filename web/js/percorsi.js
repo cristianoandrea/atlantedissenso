@@ -1,0 +1,303 @@
+/**
+ * Curatorial definitions for each artistic percorso in Scuola del Dissenso.
+ * Active percorsi bind directly to rows in data/performances.csv via `slug` (`category`).
+ * Upcoming percorsi are scaffolded from presentazione_progetto.key and will
+ * automatically populate once matching sheets are exported to performances.csv.
+ */
+export const PERCORSI = [
+  {
+    slug: "die-in",
+    index: "01",
+    code: "0.1",
+    name: "DIE-IN",
+    slideTitle: "CADDE COME CORPO MORTO CADE",
+    subtitle: "DIE-IN",
+    coverImage: "data/images/die-in/die-in-002_earth-day.jpg",
+    coverAlt: "Earth Day die-in — archival photograph",
+    status: "active",
+    nucleo: {
+      it: "Coreografia e corpo",
+      en: "Choreography and body",
+    },
+    criticalText: {
+      author: "Susan Leigh Foster",
+      work: "Choreographies of Protest",
+      publication: "Theatre Journal, vol. 55, n. 3, 2003, pp. 395–412.",
+      excerptShort:
+        "Among the earliest actions, die-ins jumbled lower Manhattan, disrupting the commutes of those working on Wall Street [...]",
+      excerptFull:
+        "Among the earliest actions, die-ins jumbled lower Manhattan, disrupting the commutes of those working on Wall Street. Lying motionless across traffic lanes and institutional thresholds, protesters transformed the vulnerable, horizontal body into a physical barrier and a stark public memorial — forcing passersby and state apparatuses to confront an ongoing crisis rendered invisible by official discourse.",
+    },
+    publicProgram: {
+      it: [
+        "L'appuntamento indaga la messa in scena della morte come strategia performativa del dissenso, analizzando la caduta, l'immobilità e la sospensione dell'azione come forme di interruzione dell'ordine quotidiano dello spazio pubblico. Particolare attenzione è rivolta alle mobilitazioni di ACT UP, movimento fondato a New York nel 1987, che attraverso la pratica del die-in ha trasformato il lutto individuale in un dispositivo di denuncia collettiva.",
+        "L'incontro si articola in una conversazione con Luca Locati Luciani e Kinkaleri, mettendo in relazione la genealogia del die-in come pratica politica con la ricerca artistica sviluppata da Kinkaleri attraverso WEST (2002–2008), progetto nel quale i passanti sono invitati a inscenare la propria morte attraverso una caduta nello spazio urbano.",
+        "Alla conversazione seguirà un'azione performativa partecipativa, volta a interrogare la nozione di re-enactment e la traducibilità del gesto in differenti contesti spaziali, sociali e politici. Entrambi i momenti si svolgeranno nello spazio pubblico, facendo coincidere il luogo della riflessione con quello della sperimentazione.",
+      ],
+      en: [
+        "This session investigates the staging of death as a performative strategy of dissent, examining falling, stillness, and the suspension of action as ways of interrupting the everyday order of public space. Special attention is given to ACT UP, founded in New York in 1987, which turned individual grief into a collective device of public denunciation through the die-in.",
+        "The encounter takes shape as a conversation with Luca Locati Luciani and Kinkaleri, linking the political genealogy of the die-in with Kinkaleri's artistic research in WEST (2002–2008), a project inviting passersby to stage their own death through a fall in urban space.",
+        "The conversation is followed by a participatory performative action questioning re-enactment and the translatability of gesture across different spatial, social, and political contexts.",
+      ],
+      speakers: [
+        {
+          name: "Kinkaleri",
+          bio: {
+            it: "Collettivo artistico fondato a Firenze nel 1995 e con sede a Prato dal 2001. La sua ricerca attraversa le arti performative, la coreografia, la sperimentazione teatrale e le arti visive, interrogando le convenzioni della rappresentazione e il rapporto tra corpo, gesto e spazio. Nel 2002 ha ricevuto il Premio Ubu per lo spettacolo «OTTO».",
+            en: "Artistic collective founded in Florence in 1995 and based in Prato since 2001. Their research spans performing arts, choreography, theatrical experimentation, and visual arts, questioning conventions of representation and the relationship between body, gesture, and space. Winner of the 2002 Ubu Prize for «OTTO».",
+          },
+        },
+        {
+          name: "Luca Locati Luciani",
+          bio: {
+            it: "Attivista, saggista, archivista e curatore, si occupa di storia dei movimenti di liberazione sessuale e della cultura LGBTQIA+. È cofondatore del Centro di Documentazione Aldo Mieli di Carrara, archivio dedicato alla conservazione e alla diffusione della memoria storica queer.",
+            en: "Activist, essayist, archivist, and curator focusing on the history of sexual liberation movements and LGBTQIA+ culture. Co-founder of the Centro di Documentazione Aldo Mieli in Carrara, an archive dedicated to preserving and sharing queer historical memory.",
+          },
+        },
+      ],
+    },
+  },
+  {
+    slug: "travestimento",
+    index: "02",
+    code: "0.2",
+    name: "TRAVESTIMENTO",
+    slideTitle: "MASCHERA E CARNEVALE",
+    subtitle: "TRAVESTIMENTO",
+    coverImage: "data/images/travestimento/travestimento-056_bread-and-puppet-theater.jpg",
+    coverAlt: "Bread and Puppet Theater street procession — archival photograph",
+    status: "active",
+    nucleo: {
+      it: "Maschera e carnevale",
+      en: "Mask and carnival",
+    },
+    criticalText: {
+      author: "Scuola del Dissenso",
+      work: "Nota sul nucleo morfologico-funzionale",
+      publication: "Repertori della protesta — Maschera, travestimento e spazio pubblico.",
+      excerptShort:
+        "Dal travestimento agrario ottocentesco alle parate carnevalesche anticoloniali, fino alle maschere antigas e ai pupazzi giganti del Novecento: il costume opera insieme come schermo di anonimato e come costruzione di un personaggio collettivo [...]",
+      excerptFull:
+        "Dal travestimento agrario ottocentesco alle parate carnevalesche anticoloniali, fino alle maschere antigas e ai pupazzi giganti del Novecento: il costume opera insieme come schermo di anonimato e come costruzione di un personaggio collettivo. Indossare una maschera o un abito altrui sospende le gerarchie quotidiane, rendendo leggibile nello spazio urbano il conflitto intorno a chi ha diritto di apparire, parodiare il potere e sottrarsi all'identificazione.",
+    },
+    publicProgram: {
+      it: [
+        "L'approfondimento pubblico dedicato a travestimento, maschera e carnevale è in preparazione nell'ambito del ciclo di incontri della Scuola del Dissenso (Centro Pecci e spazi della città di Prato, 2027).",
+        "I materiali, i contributi critici e le tracce dell'incontro confluiranno in questa sezione insieme all'espansione del repertorio iconografico.",
+      ],
+      en: [
+        "The public program session dedicated to disguise, mask, and carnival is currently in preparation as part of the Scuola del Dissenso public cycle (Centro Pecci and spaces across Prato, 2027).",
+        "Materials, critical texts, and documentation traces will be published here alongside the expanding iconographic archive.",
+      ],
+      speakers: [],
+    },
+  },
+  {
+    slug: "sottrazione",
+    index: "03",
+    code: "0.3",
+    name: "SOTTRAZIONE",
+    slideTitle: "IN SURVEILLANCE STATE WE'RE ALL CAM GIRLS",
+    subtitle: "SUBTRACTION",
+    coverImage: "web/assets/covers/sottrazione.jpg",
+    coverAlt: "How Not to Be Seen — visual reference for Subtraction",
+    status: "upcoming",
+    nucleo: {
+      it: "Sottrazione e visibilità",
+      en: "Subtraction and visibility",
+    },
+    overview: {
+      it: "Il percorso indaga le tattiche di scomparsa, opacità, rifiuto della cattura ottica e contro-sorveglianza come forme performative del dissenso: sottrarsi allo sguardo del potere, sospendere la leggibilità dei corpi e negoziare la soglia tra visibile e invisibile nello spazio pubblico e mediale.",
+      en: "This path examines tactics of disappearance, opacity, refusal of optical capture, and counter-surveillance as performative forms of dissent: withdrawing from the gaze of power, suspending bodily legibility, and negotiating the threshold between visibility and invisibility.",
+    },
+  },
+  {
+    slug: "barricata",
+    index: "04",
+    code: "0.4",
+    name: "BARRICATA",
+    slideTitle: "LA BARRICADE FERME LA RUE MAIS OUVRE LA VOIE",
+    subtitle: "BARRICATA",
+    coverImage: "web/assets/covers/barricata.jpg",
+    coverAlt: "Barricade installation — visual reference for Infrastruttura e spazio urbano",
+    status: "upcoming",
+    nucleo: {
+      it: "Infrastruttura e spazio urbano",
+      en: "Infrastructure and urban space",
+    },
+    overview: {
+      it: "Il percorso esplora la barricata e i dispositivi materiali di interruzione della circolazione come architetture temporanee del conflitto: assemblaggi improvvisati di oggetti urbani che trasformano la strada da corridoio logistico a soglia politica, spazio di tenuta collettiva e contro-monumento.",
+      en: "This path explores the barricade and material devices of circulation disruption as temporary architectures of conflict: improvised urban assemblages that turn the street from a logistical corridor into a political threshold and collective counter-monument.",
+    },
+  },
+];
+
+export const TEAM_MEMBERS = [
+  {
+    index: "01",
+    name: "Elena di Battista",
+    role: { it: "", en: "" },
+  },
+  {
+    index: "02",
+    name: "Andrea Cristiano",
+    role: { it: "", en: "" },
+  },
+];
+
+export const UI_COPY = {
+  it: {
+    siteTitle: "SCUOLA DEL DISSENSO",
+    landingTagline: "Atlante delle pratiche performative del dissenso",
+    navIntro: "Progetto",
+    navPercorsi: "Percorsi",
+    navAbout: "About",
+    heroMetaScope: "1850 — Presente",
+    heroMetaNuclei: "04 Nuclei",
+    scrollCue: "Scorri per esplorare",
+    introSectionLabel: "IL PROGETTO",
+    introMetaOriginLabel: "Riferimento",
+    introMetaOriginValue: "Repertoires of contention — Charles Tilly",
+    introMetaSpanLabel: "Arco storico",
+    introMetaSpanValue: "Metà Ottocento — Contemporaneità",
+    introMetaStructureLabel: "Struttura",
+    introMetaStructureValue: "Quattro nuclei morfologico-funzionali in espansione",
+    introParagraphs: [
+      "La piattaforma si configura come un atlante digitale e divulgativo delle forme performative del dissenso, volto a indagare le modalità attraverso cui le manifestazioni hanno storicamente organizzato corpi, immagini, simboli e dispositivi spaziali, elaborando linguaggi riconoscibili e condivisi.",
+      "A partire da una riflessione sulle discontinuità nella trasmissione intergenerazionale dei linguaggi politici, il progetto intende ricostruire una familiarità critica con i repertori della protesta, interrogandone le trasformazioni, la ripetibilità e le possibilità di riappropriazione nel presente.",
+      "Assumendo come riferimento la nozione di <em>repertoires of contention</em> elaborata dal sociologo Charles Tilly, la ricerca si sviluppa attraverso una ricognizione storico-visiva e semiotica di episodi documentati su scala internazionale, dalla metà dell’Ottocento alla contemporaneità.",
+      "L’atlante si articola inizialmente in quattro nuclei morfologico-funzionali — sottrazione e visibilità, infrastruttura e spazio urbano, maschera e carnevale, coreografia e corpo — concepiti come primi elementi di una grammatica delle forme performative del dissenso. La piattaforma costituisce uno strumento di conoscenza aperto, accessibile e in continua espansione, rigoroso nelle fonti ma non orientato all’esaustività archivistica.",
+    ],
+    percorsiSectionLabel: "PERCORSI",
+    percorsiSectionHeading: "Esplora i nuclei dell’atlante",
+    percorsiSectionHint: "Seleziona un percorso per accedere ai testi critici, all’iconografia e al public program.",
+    aboutSectionLabel: "ABOUT",
+    aboutLead: "Un progetto di ricerca, archivio visivo e public program dedicato ai linguaggi performativi della protesta.",
+    aboutBody:
+      "Scuola del Dissenso affianca alla piattaforma digitale un ciclo di incontri, conversazioni e momenti partecipativi nello spazio pubblico, con l’obiettivo di rendere accessibili materiali storici, riferimenti critici e strumenti condivisibili per lo studio e la pratica collettiva.",
+    teamSubheading: "TEAM",
+    cardEpisodesShort: (n) => `${n} ${n === 1 ? "episodio" : "episodi"}`,
+    pageTitle: "PERCORSI",
+    backToPercorsi: "PERCORSI",
+    upcomingBadge: "In preparazione",
+    footerLeft: "Scuola del Dissenso",
+    footerRight: "Atlante delle pratiche performative del dissenso",
+    episodesCount: (n) => `${n} ${n === 1 ? "episodio documentato" : "episodi documentati"}`,
+    imagesCount: (n) => `${n} ${n === 1 ? "immagine" : "immagini"}`,
+    sectionCriticalText: "SELECTED CRITICAL TEXT",
+    sectionIconography: "SELECTED ICONOGRAPHY",
+    sectionPublicProgram: "PUBLIC PROGRAM",
+    sectionTracce: "TRACCE",
+    readMore: "continua a leggere",
+    readLess: "riduci",
+    tabIconography: "Iconografia",
+    tabIndex: "Indice completo",
+    iconographyHint: "Seleziona un riferimento per aprire la scheda storica",
+    colDate: "Data",
+    colEvent: "Episodio",
+    colPlace: "Luogo",
+    speakersLabel: "CON",
+    tracceCopy:
+      "Le tracce degli incontri confluiranno nella piattaforma, in accordo con i relatori e i partecipanti, secondo modalità di restituzione diversificate in funzione dei temi affrontati e del formato di ciascun appuntamento: testi, registrazioni audio e video, documentazione fotografica, guide pratiche e materiali di approfondimento.",
+    downloadToolkit: "DOWNLOAD TOOLKIT",
+    toolkitNote:
+      "Per ciascun appuntamento sarà possibile scaricare una presentazione contenente immagini, estratti di testi, riferimenti bibliografici e altri materiali pronti all'uso, pensati per favorire l'autonoma organizzazione di incontri sullo stesso tema e la libera circolazione dei saperi.",
+    toolkitPending: "Toolkit in preparazione — disponibile a seguito dell'appuntamento pubblico.",
+    upcomingNoticeTitle: "PERCORSO IN PREPARAZIONE",
+    upcomingNoticeBody:
+      "La ricognizione storico-visiva, la selezione critica e il repertorio iconografico di questo nucleo sono attualmente in fase di ricerca e verranno integrati nella piattaforma con le prossime espansioni dell'atlante.",
+    fieldEvent: "Nome episodio",
+    fieldPlace: "Luogo",
+    fieldDate: "Data",
+    fieldSubcat: "Nota",
+    fieldContext: "Contesto storico",
+    fieldLinks: "Link per approfondire",
+    modalPrev: "← Prec",
+    modalNext: "Succ →",
+    modalClose: "Chiudi ×",
+    noPlace: "—",
+    noContext: "Scheda storica in fase di completamento.",
+    loading: "Caricamento archivio…",
+    errorPrefix: "Errore nel caricamento dell'archivio",
+    notFound: "Percorso non trovato.",
+  },
+  en: {
+    siteTitle: "SCUOLA DEL DISSENSO",
+    landingTagline: "Atlas of performative practices of dissent",
+    navIntro: "Project",
+    navPercorsi: "Paths",
+    navAbout: "About",
+    heroMetaScope: "1850 — Present",
+    heroMetaNuclei: "04 Nuclei",
+    scrollCue: "Scroll to explore",
+    introSectionLabel: "THE PROJECT",
+    introMetaOriginLabel: "Framework",
+    introMetaOriginValue: "Repertoires of contention — Charles Tilly",
+    introMetaSpanLabel: "Timespan",
+    introMetaSpanValue: "Mid-19th Century — Contemporary",
+    introMetaStructureLabel: "Structure",
+    introMetaStructureValue: "Four expanding morphological-functional nuclei",
+    introParagraphs: [
+      "The platform takes shape as a digital, public-facing atlas of performative forms of dissent, investigating how demonstrations have historically organized bodies, images, symbols, and spatial devices to craft recognizable and shared languages.",
+      "Starting from a reflection on discontinuities in the intergenerational transmission of political languages, the project seeks to rebuild a critical familiarity with protest repertoires—questioning their transformations, repeatability, and possibilities for reappropriation in the present.",
+      "Drawing on sociologist Charles Tilly’s concept of <em>repertoires of contention</em>, the research unfolds through a historical-visual and semiotic survey of internationally documented episodes, from the mid-nineteenth century to the present day.",
+      "The atlas is initially organized into four morphological-functional nuclei — subtraction and visibility, infrastructure and urban space, mask and carnival, choreography and body — conceived as the opening elements of a grammar of performative dissent. The platform is an open, accessible, and continually expanding tool of knowledge: rigorous in its sources, yet not aimed at archival exhaustiveness.",
+    ],
+    percorsiSectionLabel: "PATHS",
+    percorsiSectionHeading: "Explore the nuclei of the atlas",
+    percorsiSectionHint: "Select a path to access critical texts, visual iconography, and the public program.",
+    aboutSectionLabel: "ABOUT",
+    aboutLead: "A research project, visual archive, and public program dedicated to the performative languages of protest.",
+    aboutBody:
+      "Alongside the digital platform, Scuola del Dissenso develops a cycle of talks, conversations, and participatory actions in public space, making historical materials, critical references, and shareable tools accessible for collective study and practice.",
+    teamSubheading: "TEAM",
+    cardEpisodesShort: (n) => `${n} ${n === 1 ? "episode" : "episodes"}`,
+    pageTitle: "PERCORSI",
+    backToPercorsi: "PERCORSI",
+    upcomingBadge: "In preparation",
+    footerLeft: "Scuola del Dissenso",
+    footerRight: "Atlas of performative practices of dissent",
+    episodesCount: (n) => `${n} ${n === 1 ? "documented episode" : "documented episodes"}`,
+    imagesCount: (n) => `${n} ${n === 1 ? "image" : "images"}`,
+    sectionCriticalText: "SELECTED CRITICAL TEXT",
+    sectionIconography: "SELECTED ICONOGRAPHY",
+    sectionPublicProgram: "PUBLIC PROGRAM",
+    sectionTracce: "TRACES",
+    readMore: "continue reading",
+    readLess: "show less",
+    tabIconography: "Iconography",
+    tabIndex: "Full index",
+    iconographyHint: "Select any reference to inspect its historical record",
+    colDate: "Date",
+    colEvent: "Episode",
+    colPlace: "Location",
+    speakersLabel: "WITH",
+    tracceCopy:
+      "Documentation traces from each encounter will enter the platform in agreement with speakers and participants, taking different forms according to each topic and format: texts, audio and video recordings, photographic documentation, practical guides, and research materials.",
+    downloadToolkit: "DOWNLOAD TOOLKIT",
+    toolkitNote:
+      "For each encounter it will be possible to download a presentation containing images, text excerpts, bibliographic references, and ready-to-use materials designed to support independent study sessions and the open circulation of knowledge.",
+    toolkitPending: "Toolkit in preparation — available following the public program session.",
+    upcomingNoticeTitle: "PATH IN PREPARATION",
+    upcomingNoticeBody:
+      "Historical-visual research, critical text selection, and iconographic cataloguing for this thematic nucleus are currently underway and will be integrated in upcoming expansions of the atlas.",
+    fieldEvent: "Episode",
+    fieldPlace: "Location",
+    fieldDate: "Date",
+    fieldSubcat: "Note",
+    fieldContext: "Historical context",
+    fieldLinks: "Further reading & sources",
+    modalPrev: "← Prev",
+    modalNext: "Next →",
+    modalClose: "Close ×",
+    noPlace: "—",
+    noContext: "Historical note in progress.",
+    loading: "Loading archive…",
+    errorPrefix: "Unable to load archive",
+    notFound: "Percorso not found.",
+  },
+};
+
+export function findPercorso(slug) {
+  return PERCORSI.find((p) => p.slug === slug) || null;
+}
